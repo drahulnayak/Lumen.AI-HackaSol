@@ -1,0 +1,83 @@
+[
+  {
+    "type": "Authorized Push Payment (APP) Fraud",
+    "description": "Victims are socially engineered into voluntarily transferring funds to accounts controlled by criminals. Increasingly common in real-time payment systems.",
+    "warning_signs": [
+      "Urgent transfer requests from someone claiming to be a bank, government, or known contact.",
+      "Instructions to avoid verification channels or keep the request confidential.",
+      "Change of beneficiary details at the last moment."
+    ]
+  },
+  {
+    "type": "Account Takeover Fraud (ATO)",
+    "description": "Fraudsters gain control of a user's financial account using stolen credentials, session hijacking, SIM swap, or MFA-bypass techniques.",
+    "warning_signs": [
+      "Unrecognized login attempts or device enrollment requests.",
+      "Unexpected SIM/card deactivation.",
+      "Transaction alerts the user did not initiate."
+    ]
+  },
+  {
+    "type": "Synthetic Identity Fraud",
+    "description": "Criminals combine real and fabricated personal details to create new identities, open accounts, build credit, and take loans which later default.",
+    "warning_signs": [
+      "New account applicants with minimal history but perfect credit behaviors.",
+      "High volume of small transactions with no clear profile consistency.",
+      "Documents that appear digitally altered or lack verifiable metadata."
+    ]
+  },
+  {
+    "type": "Insider-Driven Financial Misconduct",
+    "description": "Employees manipulate data, override controls, or collaborate with external fraud rings to steal funds or misuse systems.",
+    "warning_signs": [
+      "Accessing accounts outside job scope.",
+      "Unusual after-hours system usage.",
+      "Sudden changes in lifestyle or behavior."
+    ]
+  },
+  {
+    "type": "Payment Gateway & Merchant Fraud",
+    "description": "Fraudsters set up fake merchant accounts or exploit payment gateways to process fraudulent transactions, refunds, or chargebacks.",
+    "warning_signs": [
+      "High chargeback ratios from a new merchant.",
+      "Transaction bursts from unusual geographies.",
+      "Merchants unwilling to share KYC/operational details."
+    ]
+  },
+  {
+    "type": "Loan Stacking & Digital Lending Fraud",
+    "description": "Borrowers exploit instant-loan platforms by taking multiple loans simultaneously before credit bureaus update records.",
+    "warning_signs": [
+      "Multiple inquiries across lenders in minutes.",
+      "Borrowers blocking data-sharing permissions.",
+      "Device-level anomalies indicating repeated applications."
+    ]
+  },
+  {
+    "type": "Investment & Trading Platform Scams",
+    "description": "Fake brokerage or crypto platforms promise high returns and disappear when investors attempt withdrawals.",
+    "warning_signs": [
+      "Guaranteed ROI claims or pressure to reinvest.",
+      "Opaque ownership or unregulated platforms.",
+      "Withdrawal delays or sudden 'verification issues'."
+    ]
+  },
+  {
+    "type": "Money Mule Networks",
+    "description": "Individuals are recruited to receive and transfer illicit funds under the guise of remote jobs, freelancing, or charity work.",
+    "warning_signs": [
+      "Job offers involving receiving payments into personal accounts.",
+      "Requests to withdraw cash and send via crypto or remittance services.",
+      "Unexplained inflows from unrelated third parties."
+    ]
+  },
+  {
+    "type": "RegTech & API Abuse in Fintech",
+    "description": "Attackers exploit open banking APIs, weak KYC integrations, or regulatory-tech loopholes to create fraudulent accounts or bypass verification.",
+    "warning_signs": [
+      "Unusually high API call volume from a single device/IP.",
+      "Repeated KYC failures followed by one suspicious success.",
+      "Missing device fingerprints or emulator-like signals."
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+streamlit
+google-genai
+python-dotenv
+streamlit_audiorec
+pydantic
+pillow
+google-adk
+fastapi
+uvicorn
+pandas
